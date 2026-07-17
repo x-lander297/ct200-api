@@ -9,3 +9,9 @@ python-dotenv
 requests
 python-multipart
 pytest
+openai
+groq
+pytesseract
+Pillow
+pytest
+python-dotenv

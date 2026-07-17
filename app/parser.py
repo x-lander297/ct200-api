@@ -113,7 +113,7 @@ def normalize_text(text: str) -> str:
     non-breaking hyphen to a plain '-' so search/hashing/display all see
     consistent characters regardless of which fallback font rendered them."""
     text = unicodedata.normalize("NFKC", text)
-    text = text.replace("\u2011", "-")
+    text = text.replace("\u2010", "-").replace("\u2011", "-")
     return text
 
 
