@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pdfplumber
+pymupdf
+pymongo
+pydantic
+python-dotenv
+requests
+python-multipart
+pytest
